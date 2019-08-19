@@ -10,4 +10,5 @@
 | note | Checks for notes (TODO, FIXME, etc.) | `KEYWORDS` (default: FIXME, TODO) |
 | space-before-parent | Checks for a space before parenthesis | |
 | tab | Checks for tabs instead of spaces | |
+| trailing-newlines | Checks for a single newline at the end of files | |
 | trailing-whitespace | Checks for whitespaces at the end of lines | |
