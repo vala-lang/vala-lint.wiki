@@ -4,7 +4,7 @@
 | double-spaces | Checks for double spaces | |
 | ellipsis | Checks for ellipsis character instead of three periods | |
 | line-length | Checks for a maxmimum line legnth | `max-line-length` (default: 120), `ignore-comments` (default: true) |
-| naming-convention | Checks for naming conventions | |
+| naming-convention | Checks for naming conventions | `exceptions` (default: UUID) |
 | no-space | Checks for missing spaces | |
 | note | Checks for notes (TODO, FIXME, etc.) | `keywords` (default: FIXME, TODO) |
 | space-before-parent | Checks for a space before parenthesis | |
